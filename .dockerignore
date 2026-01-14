@@ -1,0 +1,34 @@
+# Git 相关
+.git
+.gitignore
+
+# IDE 相关
+.idea
+.vscode
+*.swp
+*.swo
+*~
+
+# 构建产物
+bin/
+*.out
+coverage.html
+
+# 测试文件
+*_test.go
+
+# 文档
+*.md
+!README.md
+
+# 临时文件
+tmp/
+temp/
+
+# OpenSpec 相关
+openspec/
+.codebuddy/
+
+# 其他
+.DS_Store
+Thumbs.db

@@ -1,0 +1,16 @@
+# LLM Proxy 配置文件示例
+
+server:
+  listen: ":8888"                    # 监听地址
+  read_timeout: 30s                  # 读超时
+  write_timeout: 30s                 # 写超时
+  idle_timeout: 60s                  # 空闲超时
+  max_header_bytes: 1048576          # 最大请求头字节数 (1MB)
+
+upstream:
+  base_url: "https://api.haihub.cn" # 上游服务地址(不包含 /v1 路径)
+  timeout: 60s                       # 请求超时
+  key: "sk-xxx"    # 上游 API Key
+
+security:
+  proxy_key: "sk-devin-trial-key"        # 代理鉴权 Key
